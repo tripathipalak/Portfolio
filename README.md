@@ -46,7 +46,7 @@ This portfolio brings together my projects, technical skills, experience, and th
 | Frontend | React.js, Redux Toolkit, Tailwind CSS |
 | Backend | Node.js, Express.js, REST APIs |
 | Databases | MongoDB, Redis |
-| AI / GenAI | Gemini API, RAG, Langchain, Langgraph, FastAPI, Scikit-learn, Openrouter |
+| AI / GenAI | Gemini API, RAG, Langchain, Langgraph, Openrouter |
 | Cloud & Deployment | AWS, Docker, Vercel, Render |
 | Integrations | Firebase, Cloudinary, Razorpay |
 
