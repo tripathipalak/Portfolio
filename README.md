@@ -45,9 +45,9 @@ This portfolio brings together my projects, technical skills, experience, and th
 | Languages | JavaScript, Java, Python, HTML5, CSS3 |
 | Frontend | React.js, Redux Toolkit, Tailwind CSS |
 | Backend | Node.js, Express.js, REST APIs |
-| Databases | MongoDB, MySQL |
-| AI / GenAI | Gemini API, RAG, FastAPI, Scikit-learn |
-| Cloud & Deployment | Vercel, Render |
+| Databases | MongoDB, Redis |
+| AI / GenAI | Gemini API, RAG, Langchain, Langgraph, FastAPI, Scikit-learn, Openrouter |
+| Cloud & Deployment | AWS, Docker, Vercel, Render |
 | Integrations | Firebase, Cloudinary, Razorpay |
 
 ## 💻 Featured Projects
